@@ -135,7 +135,7 @@
     "typedoc": "0.27.2",
     "typescript": "~5.4.5",
     "vite": "6.4.5",
-    "vitest": "2.1.6"
+    "vitest": "4.1.11"
   },
   "peerDependencies": {
     "@apollo/server": ">= 4.0.0",
