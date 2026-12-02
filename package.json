@@ -97,7 +97,7 @@
     "@microsoft/api-extractor-model": "7.30.0",
     "@microsoft/tsdoc": "0.15.1",
     "@rushstack/node-core-library": "5.10.0",
-    "@trpc/server": "10.45.2",
+    "@trpc/server": "10.45.3",
     "@types/aws-lambda": "8.10.146",
     "@types/body-parser": "1.19.5",
     "@types/connect": "3.4.38",
