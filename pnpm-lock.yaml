@@ -181,8 +181,8 @@ importers:
         specifier: ~5.4.5
         version: 5.4.5
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
+        specifier: 6.4.6
+        version: 6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
       vitest:
         specifier: 2.1.6
         version: 2.1.6(@types/node@18.19.67)(jiti@2.7.0)(supports-color@8.1.1)(tsx@4.19.2)(yaml@2.9.1)
@@ -4698,8 +4698,8 @@ packages:
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -6741,13 +6741,13 @@ snapshots:
       chai: 5.3.3
       tinyrainbow: 1.2.0
 
-  '@vitest/mocker@2.1.6(vite@6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1))':
+  '@vitest/mocker@2.1.6(vite@6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 2.1.6
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
 
   '@vitest/pretty-format@2.1.6':
     dependencies:
@@ -9719,7 +9719,7 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
       es-module-lexer: 1.7.0
       pathe: 1.1.2
-      vite: 6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -9734,7 +9734,7 @@ snapshots:
       - tsx
       - yaml
 
-  vite@6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1):
+  vite@6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -9752,7 +9752,7 @@ snapshots:
   vitest@2.1.6(@types/node@18.19.67)(jiti@2.7.0)(supports-color@8.1.1)(tsx@4.19.2)(yaml@2.9.1):
     dependencies:
       '@vitest/expect': 2.1.6
-      '@vitest/mocker': 2.1.6(vite@6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1))
+      '@vitest/mocker': 2.1.6(vite@6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1))
       '@vitest/pretty-format': 2.1.9
       '@vitest/runner': 2.1.6
       '@vitest/snapshot': 2.1.6
@@ -9768,7 +9768,7 @@ snapshots:
       tinyexec: 0.3.2
       tinypool: 1.1.1
       tinyrainbow: 1.2.0
-      vite: 6.4.5(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@18.19.67)(jiti@2.7.0)(tsx@4.19.2)(yaml@2.9.1)
       vite-node: 2.1.6(@types/node@18.19.67)(jiti@2.7.0)(supports-color@8.1.1)(tsx@4.19.2)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
