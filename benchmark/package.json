@@ -33,6 +33,6 @@
     "aws-lambda": "1.0.7",
     "chokidar": "5.0.0",
     "ts-node": "10.9.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
